@@ -30,6 +30,9 @@ Follow these steps to get the project running locally.
 
 1. Clone or Create the Project
 If you haven't already created the project:
+```
+git clone https://github.com/makari25/saas-portifolio.git
+```
 
 npx create-next-app@latest saas-portfolio --typescript --tailwind --eslint --appcd saas-portfolio
 2. Install Dependencies
